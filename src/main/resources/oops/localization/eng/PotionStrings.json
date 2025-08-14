@@ -1,0 +1,309 @@
+{
+  "${modID}:BrewOfAmbrosia": {
+    "NAME": "Brew of Ambrosia",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #pAmbrosia Potions."
+    ]
+  },
+
+  "${modID}:BrewOfAncients": {
+    "NAME": "Brew of Ancients",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #yAncient Potions."
+    ]
+  },
+
+  "${modID}:BrewOfAttacks": {
+    "NAME": "Brew of Attacks",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #rAttack Potions."
+    ]
+  },
+
+  "${modID}:BrewOfBlessing": {
+    "NAME": "Brew of Blessing",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#e36159]Blessing [#e36159]of[] [#e36159]the[] [#e36159]Forge[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfBlocking": {
+    "NAME": "Brew of Blocking",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #bBlock Potions."
+    ]
+  },
+
+  "${modID}:BrewOfBlood": {
+    "NAME": "Brew of Blood",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #rBlood Potions."
+    ]
+  },
+
+  "${modID}:BrewOfBronze": {
+    "NAME": "Brew of Bronze",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #yLiquid #yBronze Potions."
+    ]
+  },
+
+  "${modID}:BrewOfCapacity": {
+    "NAME": "Brew of Capacity",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#7393b3]Potion[] [#7393b3]of[] [#7393b3]Capacity[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfChaos": {
+    "NAME": "Brew of Chaos",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#ff4545]Distilled[] [#ff4545]Chaos[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfColorless": {
+    "NAME": "Brew of Colorless",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#999999]Colorless[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfCrashing": {
+    "NAME": "Brew of Crashing",
+    "DESCRIPTIONS": [
+      "#rThis #rpotion #rcrashes #ryour #rgame. #rI'm #rserious."
+    ]
+  },
+
+  "${modID}:BrewOfCultists": {
+    "NAME": "Brew of Cultists",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#a3a3a3]Cultist[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfCunning": {
+    "NAME": "Brew of Cunning",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#00ab20]Cunning[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfDarkness": {
+    "NAME": "Brew of Darkness",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#666666]Essence[] [#666666]of[] [#666666]Darkness[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfDexterity": {
+    "NAME": "Brew of Dexterity",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #gDexterity Potions."
+    ]
+  },
+
+  "${modID}:BrewOfDud": {
+    "NAME": "Brew of Dud",
+    "DESCRIPTIONS": [
+      "Fill all your potion slots with empty potion slots."
+    ]
+  },
+
+  "${modID}:BrewOfDuplication": {
+    "NAME": "Brew of Duplication",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#ff8080]Duplication[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfElixirs": {
+    "NAME": "Brew of Elixirs",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#ffffff]Elixir[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfEnergy": {
+    "NAME": "Brew of Energy",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #yEnergy Potions."
+    ]
+  },
+
+  "${modID}:BrewOfEntropicBrew": {
+    "NAME": "Brew of Entropic Brew",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#f8a6ff]Entropic[] [#f8a6ff]Brew[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfExplosions": {
+    "NAME": "Brew of Explosions",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #rExplosive Potions."
+    ]
+  },
+
+  "${modID}:BrewOfFairies": {
+    "NAME": "Brew of Fairies",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#bced95]Fairy[] [#bced95]in[] [#bced95]a[] [#bced95]Bottle[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfFear": {
+    "NAME": "Brew of Fear",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#8a625b]Fear[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfFire": {
+    "NAME": "Brew of Fire",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #rFire Potions."
+    ]
+  },
+
+  "${modID}:BrewOfFlex": {
+    "NAME": "Brew of Flex",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#c43d1f]Flex[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfFocus": {
+    "NAME": "Brew of Focus",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#5690e8]Focus[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfGamblers": {
+    "NAME": "Brew of Gamblers",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#a9a9a9]Gambler's[] [#a9a9a9]Brew[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfGhosts": {
+    "NAME": "Brew of Ghosts",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#ffffff]Ghost[] [#ffffff]In[] [#ffffff]A[] [#ffffff]Jar[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfHearts": {
+    "NAME": "Brew of Hearts",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#ffffff]Heart[] [#ffffff]of[] [#ffffff]Iron[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfJuice": {
+    "NAME": "Brew of Juice",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#e8ae56]Fruit[] [#e8ae56]Juice[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfMemories": {
+    "NAME": "Brew of Memories",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#40608f]Liquid[] [#40608F]Memories[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfMiracles": {
+    "NAME": "Brew of Miracles",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #yBottled #yMiracle Potions."
+    ]
+  },
+
+  "${modID}:BrewOfPoison": {
+    "NAME": "Brew of Poison",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with #gPoison Potions."
+    ]
+  },
+
+  "${modID}:BrewOfPowers": {
+    "NAME": "Brew of Powers",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#56afe8]Power[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfRegen": {
+    "NAME": "Brew of Regen",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#d4d4d4]Regen[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfSkills": {
+    "NAME": "Brew of Skills",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#71d656]Skill[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfSmoke": {
+    "NAME": "Brew of Smoke",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#757575]Smoke[] [#757575]Bomb[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfSneckoOil": {
+    "NAME": "Brew of Snecko Oil",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#39bd42]Snecko[] [#39bd42]Oil[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfSpeed": {
+    "NAME": "Brew of Speed",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#a3fffb]Speed[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfStances": {
+    "NAME": "Brew of Stances",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#c866d1]Stance[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfSteel": {
+    "NAME": "Brew of Steel",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#c2c2c2]Essence[] [#c2c2c2]of[] [#c2c2c2]Steel[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfStrength": {
+    "NAME": "Brew of Strength",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#d6295e]Strength[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfSwiftness": {
+    "NAME": "Brew of Swiftness",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#95b4e6]Swift[] Potions."
+    ]
+  },
+
+  "${modID}:BrewOfWeakness": {
+    "NAME": "Brew of Weakness",
+    "DESCRIPTIONS": [
+      "Fill all your empty potion slots with [#8f6f40]Weak[] Potions."
+    ]
+  }
+}

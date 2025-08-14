@@ -1,0 +1,56 @@
+package oops.potions;
+
+import com.badlogic.gdx.graphics.Color;
+import com.megacrit.cardcrawl.actions.common.ObtainPotionAction;
+import com.megacrit.cardcrawl.characters.AbstractPlayer;
+import com.megacrit.cardcrawl.core.AbstractCreature;
+import com.megacrit.cardcrawl.core.Settings;
+import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
+import com.megacrit.cardcrawl.events.shrines.WeMeetAgain;
+import com.megacrit.cardcrawl.helpers.CardHelper;
+import com.megacrit.cardcrawl.potions.Ambrosia;
+import com.megacrit.cardcrawl.rooms.AbstractRoom;
+import com.megacrit.cardcrawl.vfx.ObtainPotionEffect;
+
+import static oops.OopsAllEntropicBrewMod.makeID;
+
+public class BrewOfAmbrosia extends BasePotion {
+    // Modify this ID
+    public static final String ID = makeID(BrewOfAmbrosia.class.getSimpleName());
+
+    private static final Color LIQUID_COLOR = CardHelper.getColor(200,112,191);
+    private static final Color HYBRID_COLOR = CardHelper.getColor(171,56,104);
+
+    public BrewOfAmbrosia() {
+        super(ID, PotionRarity.RARE, PotionSize.EYE, LIQUID_COLOR, HYBRID_COLOR, null);
+        playerClass = AbstractPlayer.PlayerClass.WATCHER;
+        labOutlineColor = Settings.PURPLE_RELIC_COLOR;
+    }
+
+    @Override
+    public void use(AbstractCreature target) {
+        int i;
+        if (AbstractDungeon.getCurrRoom().phase == AbstractRoom.RoomPhase.COMBAT) {
+            for(i = 0; i < AbstractDungeon.player.potionSlots; ++i) {
+                this.addToBot(new ObtainPotionAction(new Ambrosia()));
+            }
+        } else if (AbstractDungeon.player.hasRelic("Sozu")) {
+            AbstractDungeon.player.getRelic("Sozu").flash();
+        } else for (i = 0; i < AbstractDungeon.player.potionSlots; ++i) {
+            AbstractDungeon.effectsQueue.add(new ObtainPotionEffect(new Ambrosia()));
+        }
+    }
+
+    public boolean canUse() {
+        if (AbstractDungeon.actionManager.turnHasEnded && AbstractDungeon.getCurrRoom().phase == AbstractRoom.RoomPhase.COMBAT) {
+            return false;
+        } else {
+            return AbstractDungeon.getCurrRoom().event == null || !(AbstractDungeon.getCurrRoom().event instanceof WeMeetAgain);
+        }
+    }
+
+    @Override
+    public String getDescription() {
+        return DESCRIPTIONS[0];
+    }
+}
